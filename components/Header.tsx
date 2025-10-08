@@ -1,6 +1,8 @@
 import Link from 'next/link';
 import React from 'react';
 import Image from 'next/image';
+import NavItems from '@/components/NavItems';
+import UserDropdown from '@/components/UserDropdown';
 
 const Header = () => {
   return (
@@ -15,8 +17,10 @@ const Header = () => {
             className="h-8 w-auto cursor-pointer"
           />
         </Link>
-        <nav className="hidden sm:block">{/* NavItems */}</nav>
-        {/* UserDropdown */}
+        <nav className="hidden sm:block">
+          <NavItems />
+        </nav>
+        <UserDropdown />
       </div>
     </header>
   );
